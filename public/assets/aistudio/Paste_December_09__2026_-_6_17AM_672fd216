@@ -1,0 +1,962 @@
+{
+  "inspector": "VidGrab AI Site Inspector v2",
+  "anonymized": true,
+  "eventsCount": 157,
+  "hostsLegend": {
+    "source1.test": "site_source",
+    "host1.test": "lecteur_ou_cdn",
+    "embed2-voe.test": "lecteur_ou_cdn",
+    "host3.test": "lecteur_ou_cdn",
+    "host4.test": "lecteur_ou_cdn",
+    "host5.test": "lecteur_ou_cdn",
+    "embed6-voe.test": "lecteur_ou_cdn",
+    "host7.test": "lecteur_ou_cdn",
+    "host8.test": "lecteur_ou_cdn",
+    "host9.test": "lecteur_ou_cdn",
+    "host10.test": "lecteur_ou_cdn",
+    "host11.test": "lecteur_ou_cdn",
+    "host12.test": "lecteur_ou_cdn",
+    "host13.test": "lecteur_ou_cdn",
+    "host14.test": "lecteur_ou_cdn",
+    "host15.test": "lecteur_ou_cdn",
+    "host16.test": "lecteur_ou_cdn",
+    "embed17-streamtape.test": "lecteur_ou_cdn",
+    "host18.test": "lecteur_ou_cdn",
+    "host19.test": "lecteur_ou_cdn"
+  },
+  "events": [
+    {
+      "time": "06:14:17.839",
+      "category": "SYS",
+      "summary": "Journal des actions réinitialisé"
+    },
+    {
+      "time": "06:14:24.506",
+      "category": "NAV",
+      "summary": "Navigation: https:\/\/source1.test\/"
+    },
+    {
+      "time": "06:14:24.747",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/wp-content\/themes\/madara\/js\/ajax.js?ver=6.7.2"
+    },
+    {
+      "time": "06:14:27.386",
+      "category": "DOM",
+      "summary": "Structure \/",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[],\"linksCount\":106,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:14:30.452",
+      "category": "CLICK",
+      "summary": "Clic a.open-search-main-menu",
+      "details": "javascript:;"
+    },
+    {
+      "time": "06:14:43.411",
+      "category": "NAV",
+      "summary": "Navigation: https:\/\/source1.test\/sitemap.xml"
+    },
+    {
+      "time": "06:14:45.345",
+      "category": "DOM",
+      "summary": "Structure \/sitemap.xml",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/sitemap.xml\",\"cf\":false,\"forms\":[],\"selects\":[],\"linksCount\":0,\"linksSample\":[],\"iframes\":[],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:14:53.071",
+      "category": "CLICK",
+      "summary": "Clic span \"https:\/\/source1.test\/anime\/red-river\/red-river-23-vostfr\/\"",
+      "details": "\/sitemap.xml"
+    },
+    {
+      "time": "06:14:54.309",
+      "category": "CLICK",
+      "summary": "Clic span.html-tag \"<lastmod>\"",
+      "details": "\/sitemap.xml"
+    },
+    {
+      "time": "06:14:55.501",
+      "category": "CLICK",
+      "summary": "Clic span.html-tag \"<loc>\"",
+      "details": "\/sitemap.xml"
+    },
+    {
+      "time": "06:15:05.998",
+      "category": "CLICK",
+      "summary": "Clic span \"https:\/\/source1.test\/anime\/dark-machine-the-animation\/dark-m\"",
+      "details": "\/sitemap.xml"
+    },
+    {
+      "time": "06:15:07.854",
+      "category": "NAV",
+      "summary": "Navigation: https:\/\/source1.test\/"
+    },
+    {
+      "time": "06:15:07.962",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/wp-content\/themes\/madara\/js\/ajax.js?ver=6.7.2"
+    },
+    {
+      "time": "06:15:09.240",
+      "category": "DOM",
+      "summary": "Structure \/",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[],\"linksCount\":106,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:15:09.330",
+      "category": "CLICK",
+      "summary": "Clic a \"Red River\"",
+      "details": "https:\/\/source1.test\/anime\/red-river\/"
+    },
+    {
+      "time": "06:15:10.176",
+      "category": "NAV",
+      "summary": "Navigation: https:\/\/source1.test\/anime\/red-river\/"
+    },
+    {
+      "time": "06:15:10.371",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host1.test\/embed\/TLmRzMmyYok?enablejsapi=1"
+    },
+    {
+      "time": "06:15:10.701",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/wp-admin\/admin-ajax.php"
+    },
+    {
+      "time": "06:15:11.388",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host1.test\/s\/_\/ytembeds\/_\/ss\/k=ytembeds.base.feXu08ifgw4.L.W.O\/am=AAAAAEAAADg\/d=1\/br=1\/rs=AGKMywH2NVhD1sjXSnulDrUnJ9P5Mzp2gg\/m=root,base"
+    },
+    {
+      "time": "06:15:11.394",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host1.test\/s\/_\/ytembeds\/_\/js\/k=ytembeds.base.en_US.UQ4AJlXS6ek.2021.O\/am=AAAAAEAAADg\/d=1\/excm=base,root\/br=1\/rs=AGKMywGvsctcOUjd_jZLVwoiCvu55yik7g\/m=root,base"
+    },
+    {
+      "time": "06:15:11.397",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host1.test\/s\/player\/65ba00d2\/player_embed_es6_tcl.vflset\/fr_FR\/base.js"
+    },
+    {
+      "time": "06:15:11.691",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host1.test\/s\/_\/ytembeds\/_\/js\/k=ytembeds.base.en_US.UQ4AJlXS6ek.2021.O\/ck=ytembeds.base.feXu08ifgw4.L.W.O\/am=AAAAAEAAADg\/d=1\/exm=base,root\/excm=base,root\/ed=1\/br=1\/rs=AGKMywGTzwvnUzfhjBvSpOUNGeCYXWv6vA\/m=r78Drb"
+    },
+    {
+      "time": "06:15:13.018",
+      "category": "DOM",
+      "summary": "Structure \/anime\/red-river\/",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/anime\/red-river\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[],\"linksCount\":62,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/host1.test\/embed\/TLmRzMmyYok?enablejsapi=1\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:15:15.171",
+      "category": "CLICK",
+      "summary": "Clic a \"Red River - 01 VOSTFR - 01\"",
+      "details": "https:\/\/source1.test\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:15:15.833",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host1.test\/api\/stats\/atr?ns=yt&el=embedded&cpn=c0XWEFpnpexFTJLq&ver=2&cmt=0&fs=0&rt=4.001&euri=https:\/\/voiranime.cx\/&lact=4084&cl=1037727503&mos=0&volume=100&cbrand=motorola&cbr=Chrome Mobile Webview&cbrver=158.0.8127.92&c=WEB_EMBEDDED_PLAYER&cver=2.20261207.00.00&cplayer=UNIPLAYER&cmodel=one 5g ace&cos=Android&cosver=11&cplatform=MOBILE&epm=1&hl=fr_FR&cr=US&len=54&fexp=<len:567>&muted=0&conn=7&docid=TLmRzMmyYok"
+    },
+    {
+      "time": "06:15:15.872",
+      "category": "NAV",
+      "summary": "Navigation: https:\/\/source1.test\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:15:16.015",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/embed-ejoafg6xqul6.html"
+    },
+    {
+      "time": "06:15:16.355",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/wp-admin\/admin-ajax.php"
+    },
+    {
+      "time": "06:15:17.426",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/static\/most-replayed-v27.js?v=27"
+    },
+    {
+      "time": "06:15:17.461",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-ejoafg6xqul6.html"
+    },
+    {
+      "time": "06:15:19.579",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-ejoafg6xqul6.html"
+    },
+    {
+      "time": "06:15:19.661",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/static\/img\/buff.svg"
+    },
+    {
+      "time": "06:15:21.678",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-ejoafg6xqul6.html"
+    },
+    {
+      "time": "06:15:22.180",
+      "category": "DOM",
+      "summary": "Structure \/anime\/red-river\/red-river-01-vostfr\/",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/anime\/red-river\/red-river-01-vostfr\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[{\"selector\":\"select.selectpicker.host-select\",\"count\":4,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR VOE\",\"LECTEUR Stape\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":23,\"sample\":[\"23\",\"22\",\"21\",\"20\"]},{\"selector\":\"select.selectpicker.host-select\",\"count\":4,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR VOE\",\"LECTEUR Stape\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":23,\"sample\":[\"23\",\"22\",\"21\",\"20\"]}],\"linksCount\":34,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/embed2-voe.test\/embed-ejoafg6xqul6.html\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:15:23.778",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-ejoafg6xqul6.html"
+    },
+    {
+      "time": "06:15:23.842",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/host3.test\/hls2\/03\/02611\/ejoafg6xqul6_n\/index-v1-a1.m3u8?t=<len:44>&s=1796786118&e=43200&v=&srv=box-1396-t10&i=0.4&sp=0&asn=37054"
+    },
+    {
+      "time": "06:15:24.329",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (1080p)",
+      "details": "https:\/\/host3.test\/hls2\/03\/02611\/ejoafg6xqul6_n\/index-v1-a1.m3u8?t=<len:44>&s=1796786118&e=43200&v=&srv=box-1396-t10&i=0.4&sp=0&asn=37054"
+    },
+    {
+      "time": "06:15:24.633",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (480p)",
+      "details": "https:\/\/host3.test\/hls2\/03\/02611\/ejoafg6xqul6_l\/index-v1-a1.m3u8?t=<len:44>&s=1796786118&e=43200&v=&srv=box-1396-t10&i=0.4&sp=0&asn=37054"
+    },
+    {
+      "time": "06:15:25.882",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-ejoafg6xqul6.html"
+    },
+    {
+      "time": "06:15:26.738",
+      "category": "CLICK",
+      "summary": "Clic select.selectpicker.host-select \"LECTEUR myTV LECTEUR MOON LECTEUR VOE LECTEUR Stape\"",
+      "details": "\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:15:27.756",
+      "category": "SELECT",
+      "summary": "Select select.selectpicker.host-select -> \"LECTEUR MOON\" (4 choix)",
+      "details": "index=1 value=LECTEUR MOON"
+    },
+    {
+      "time": "06:15:27.798",
+      "category": "CLICK",
+      "summary": "Clic select.selectpicker.host-select \"LECTEUR myTV LECTEUR MOON LECTEUR VOE LECTEUR Stape\"",
+      "details": "\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:15:27.800",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/e\/jdhw4r3yf8fl"
+    },
+    {
+      "time": "06:15:28.411",
+      "category": "DOM",
+      "summary": "Structure \/anime\/red-river\/red-river-01-vostfr\/",
+      "details": "{\"reason\":\"after_select\",\"path\":\"\/anime\/red-river\/red-river-01-vostfr\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[{\"selector\":\"select.selectpicker.host-select\",\"count\":4,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR VOE\",\"LECTEUR Stape\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":23,\"sample\":[\"23\",\"22\",\"21\",\"20\"]},{\"selector\":\"select.selectpicker.host-select\",\"count\":4,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR VOE\",\"LECTEUR Stape\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":23,\"sample\":[\"23\",\"22\",\"21\",\"20\"]}],\"linksCount\":34,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/host4.test\/e\/jdhw4r3yf8fl\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:15:29.488",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/jdhw4r3yf8fl\/embed\/details"
+    },
+    {
+      "time": "06:15:29.810",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/jdhw4r3yf8fl\/embed\/settings"
+    },
+    {
+      "time": "06:15:30.222",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host4.test\/e\/jdhw4r3yf8fl"
+    },
+    {
+      "time": "06:15:31.180",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/access\/challenge"
+    },
+    {
+      "time": "06:15:31.657",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/access\/attest"
+    },
+    {
+      "time": "06:15:31.983",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/jdhw4r3yf8fl\/embed\/captcha"
+    },
+    {
+      "time": "06:15:32.338",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/jdhw4r3yf8fl\/embed\/captcha\/verify"
+    },
+    {
+      "time": "06:15:32.618",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/jdhw4r3yf8fl\/embed\/playback"
+    },
+    {
+      "time": "06:15:34.680",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host4.test\/e\/jdhw4r3yf8fl"
+    },
+    {
+      "time": "06:15:35.731",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/host4.test\/e\/jdhw4r3yf8fl"
+    },
+    {
+      "time": "06:15:37.342",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (1080p)",
+      "details": "https:\/\/host5.test\/hls2\/05\/11618\/jdhw4r3yf8fl_x\/index-v1-a1.m3u8?t=<len:43>&s=1796786134&e=10800&f=58091021&srv=1055&asn=&sp=5500&p=0"
+    },
+    {
+      "time": "06:15:37.840",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/host4.test\/e\/jdhw4r3yf8fl"
+    },
+    {
+      "time": "06:15:38.481",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/host5.test\/hls2\/05\/11618\/jdhw4r3yf8fl_x\/index-v1-a1.m3u8?t=<len:43>&s=1796786134&e=10800&f=58091021&srv=1055&asn=&sp=5500&p=0"
+    },
+    {
+      "time": "06:15:38.535",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host4.test\/e\/jdhw4r3yf8fl"
+    },
+    {
+      "time": "06:15:39.123",
+      "category": "CLICK",
+      "summary": "Clic select.selectpicker.host-select \"LECTEUR myTV LECTEUR MOON LECTEUR VOE LECTEUR Stape\"",
+      "details": "\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:15:40.141",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/jdhw4r3yf8fl\/embed\/view"
+    },
+    {
+      "time": "06:15:40.174",
+      "category": "SELECT",
+      "summary": "Select select.selectpicker.host-select -> \"LECTEUR VOE\" (4 choix)",
+      "details": "index=2 value=LECTEUR VOE"
+    },
+    {
+      "time": "06:15:40.223",
+      "category": "CLICK",
+      "summary": "Clic select.selectpicker.host-select \"LECTEUR myTV LECTEUR MOON LECTEUR VOE LECTEUR Stape\"",
+      "details": "\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:15:40.229",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed6-voe.test\/e\/ez6ttz7kce0u"
+    },
+    {
+      "time": "06:15:40.829",
+      "category": "DOM",
+      "summary": "Structure \/anime\/red-river\/red-river-01-vostfr\/",
+      "details": "{\"reason\":\"after_select\",\"path\":\"\/anime\/red-river\/red-river-01-vostfr\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[{\"selector\":\"select.selectpicker.host-select\",\"count\":4,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR VOE\",\"LECTEUR Stape\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":23,\"sample\":[\"23\",\"22\",\"21\",\"20\"]},{\"selector\":\"select.selectpicker.host-select\",\"count\":4,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR VOE\",\"LECTEUR Stape\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":23,\"sample\":[\"23\",\"22\",\"21\",\"20\"]}],\"linksCount\":34,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/embed6-voe.test\/e\/ez6ttz7kce0u\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:15:41.479",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host7.test\/e\/ez6ttz7kce0u"
+    },
+    {
+      "time": "06:15:42.845",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host8.test\/ajax\/libs\/jquery\/3.7.1\/jquery.min.js"
+    },
+    {
+      "time": "06:15:43.312",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host8.test\/ajax\/libs\/bootstrap\/5.3.3\/js\/bootstrap.bundle.min.js"
+    },
+    {
+      "time": "06:15:44.762",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host8.test\/ajax\/libs\/vanilla-lazyload\/10.17.0\/lazyload.min.js"
+    },
+    {
+      "time": "06:15:45.423",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host7.test\/e\/ez6ttz7kce0u"
+    },
+    {
+      "time": "06:15:47.403",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host7.test\/e\/ez6ttz7kce0u"
+    },
+    {
+      "time": "06:15:49.063",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host9.test\/utils\/xapi\/multi-sync.html?p=19564_2&endpoint=us-east&gdpr=0"
+    },
+    {
+      "time": "06:15:49.066",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host10.test\/?gdpr=0&gdpr_consent=null&us_privacy=null&r=<len:153>"
+    },
+    {
+      "time": "06:15:49.086",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host11.test\/AdServer\/js\/user_sync.html?p=156592&predirect=<len:146>&gdpr=0"
+    },
+    {
+      "time": "06:15:49.094",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host12.test\/sync-iframe?gdpr=0&gdpr_consent=null&redirect=<len:126>"
+    },
+    {
+      "time": "06:15:49.098",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host13.test\/api\/sync?callerId=6&nwid=3630&gdpr=0&gdpr_consent=null&url=<len:118>"
+    },
+    {
+      "time": "06:15:49.109",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host14.test\/getuid\/12991?gdpr=0&gdpr_consent=null&us_privacy=null&r=<len:145>"
+    },
+    {
+      "time": "06:15:49.113",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host15.test\/api\/1.0\/id5-api.js"
+    },
+    {
+      "time": "06:15:49.138",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (720p)",
+      "details": "https:\/\/host16.test\/engine\/hls2\/01\/17706\/ez6ttz7kce0u_,n,.urlset\/index-v1-a1.m3u8?t=<len:43>&s=1796786144&e=14400&f=88531713&node=<len:44>&i=0.1&sp=2500&asn=37054&q=n&rq=<len:40>"
+    },
+    {
+      "time": "06:15:49.504",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host7.test\/e\/ez6ttz7kce0u"
+    },
+    {
+      "time": "06:15:49.929",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/host16.test\/engine\/hls2\/01\/17706\/ez6ttz7kce0u_,n,.urlset\/index-v1-a1.m3u8?t=<len:43>&s=1796786144&e=14400&f=88531713&node=<len:44>&i=0.1&sp=2500&asn=37054&q=n&rq=<len:40>"
+    },
+    {
+      "time": "06:15:50.687",
+      "category": "CLICK",
+      "summary": "Clic select.selectpicker.host-select \"LECTEUR myTV LECTEUR MOON LECTEUR VOE LECTEUR Stape\"",
+      "details": "\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:15:51.608",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/host7.test\/e\/ez6ttz7kce0u"
+    },
+    {
+      "time": "06:15:51.965",
+      "category": "SELECT",
+      "summary": "Select select.selectpicker.host-select -> \"LECTEUR Stape\" (4 choix)",
+      "details": "index=3 value=LECTEUR Stape"
+    },
+    {
+      "time": "06:15:52.011",
+      "category": "CLICK",
+      "summary": "Clic select.selectpicker.host-select \"LECTEUR myTV LECTEUR MOON LECTEUR VOE LECTEUR Stape\"",
+      "details": "\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:15:52.028",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed17-streamtape.test\/e\/pj1lWylkO4crrb7"
+    },
+    {
+      "time": "06:15:52.625",
+      "category": "DOM",
+      "summary": "Structure \/anime\/red-river\/red-river-01-vostfr\/",
+      "details": "{\"reason\":\"after_select\",\"path\":\"\/anime\/red-river\/red-river-01-vostfr\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[{\"selector\":\"select.selectpicker.host-select\",\"count\":4,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR VOE\",\"LECTEUR Stape\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":23,\"sample\":[\"23\",\"22\",\"21\",\"20\"]},{\"selector\":\"select.selectpicker.host-select\",\"count\":4,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR VOE\",\"LECTEUR Stape\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":23,\"sample\":[\"23\",\"22\",\"21\",\"20\"]}],\"linksCount\":34,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/embed17-streamtape.test\/e\/pj1lWylkO4crrb7\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:15:55.062",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed17-streamtape.test\/e\/pj1lWylkO4crrb7"
+    },
+    {
+      "time": "06:15:55.530",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/google.com\/recaptcha\/api2\/anchor?ar=1&k=<len:40>&co=aHR0cHM6Ly9zdHJlYW10YXBlLmNvbTo0NDM.&hl=fr&v=DqDoLJqJmjhqr0vRwNZ2MCHA&size=invisible&anchor-ms=20000&execute-ms=30000&ovv=CADq00gF&cb=c9p20u35ok7d"
+    },
+    {
+      "time": "06:15:59.276",
+      "category": "SNIFF",
+      "summary": "Flux MP4 capturé (Auto)",
+      "details": "https:\/\/embed17-streamtape.test\/get_video?id=pj1lWylkO4crrb7&expires=<len:10>&ip=F0OQKRWQKxSHDN&token=<len:12>&stream=1"
+    },
+    {
+      "time": "06:16:00.306",
+      "category": "SNIFF",
+      "summary": "Flux MP4 capturé (Auto)",
+      "details": "https:\/\/host18.test\/radosgw\/pj1lWylkO4crrb7\/lh8iq37JMNtSuQAHYuzSeJx5_dSHGkpXOKJSp1-WJeF2tYYRnc0IUMsETVJXh42X2JuC6BU8wKRalcTyEjwTpzN0BpGiCXFYXYj_MSnKPlWvupuPfumorwx3Mr8lHlNqPAf9sBMqbP0gBsnjhhpoIF3pse_qCUuGnLFGhYh7CkXHKzw04dS5Hf8SWjVjF7luukbMORLDgqXHtl41wAPJSS6YHfMTpX7FRISXEaaeMJLfdThQlQPLzePsLn92H5HCn5EtnTs27l90xbiAC5Z3-7b16vjmUpP3ZE47mQ\/Red+River+-+01+VOSTFR.mp4?stream=1"
+    },
+    {
+      "time": "06:16:04.146",
+      "category": "CLICK",
+      "summary": "Clic a.open-search-main-menu",
+      "details": "javascript:;"
+    },
+    {
+      "time": "06:16:05.944",
+      "category": "CLICK",
+      "summary": "Clic input[name=\"phrase\"].orig \"Search input\"",
+      "details": "\/anime\/red-river\/red-river-01-vostfr\/"
+    },
+    {
+      "time": "06:16:08.061",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/google.com\/complete\/search?q=B&hl=en&nolabels=t&client=hp&ds=&callback=<len:50>&fn=<len:40>"
+    },
+    {
+      "time": "06:16:08.343",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/google.com\/complete\/search?q=Bl&hl=en&nolabels=t&client=hp&ds=&callback=<len:50>&fn=<len:40>"
+    },
+    {
+      "time": "06:16:08.638",
+      "category": "API",
+      "summary": "XHR POST https:\/\/source1.test\/wp-admin\/admin-ajax.php",
+      "details": "https:\/\/source1.test\/wp-admin\/admin-ajax.php"
+    },
+    {
+      "time": "06:16:08.647",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/wp-admin\/admin-ajax.php"
+    },
+    {
+      "time": "06:16:08.839",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/google.com\/complete\/search?q=Ble&hl=en&nolabels=t&client=hp&ds=&callback=<len:50>&fn=<len:40>"
+    },
+    {
+      "time": "06:16:09.314",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/google.com\/complete\/search?q=Blea&hl=en&nolabels=t&client=hp&ds=&callback=<len:50>&fn=<len:40>"
+    },
+    {
+      "time": "06:16:09.507",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed17-streamtape.test\/e\/pj1lWylkO4crrb7"
+    },
+    {
+      "time": "06:16:10.491",
+      "category": "INPUT",
+      "summary": "Saisie input[name=\"phrase\"].orig: \"Blea\"",
+      "details": "placeholder=Rechercher en VF..."
+    },
+    {
+      "time": "06:16:11.379",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed17-streamtape.test\/e\/pj1lWylkO4crrb7"
+    },
+    {
+      "time": "06:16:13.459",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed17-streamtape.test\/e\/pj1lWylkO4crrb7"
+    },
+    {
+      "time": "06:16:13.639",
+      "category": "CLICK",
+      "summary": "Clic a.asp_res_url \"Bleach (VF)\"",
+      "details": "https:\/\/source1.test\/anime\/bleach-vf\/"
+    },
+    {
+      "time": "06:16:14.280",
+      "category": "NAV",
+      "summary": "Navigation: https:\/\/source1.test\/anime\/bleach-vf\/"
+    },
+    {
+      "time": "06:16:14.741",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/wp-admin\/admin-ajax.php"
+    },
+    {
+      "time": "06:16:16.191",
+      "category": "DOM",
+      "summary": "Structure \/anime\/bleach-vf\/",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/anime\/bleach-vf\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[],\"linksCount\":404,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:16:19.205",
+      "category": "CLICK",
+      "summary": "Clic a \"Bleach - 001 VF - 001\"",
+      "details": "https:\/\/source1.test\/anime\/bleach-vf\/bleach-001-vf\/"
+    },
+    {
+      "time": "06:16:20.080",
+      "category": "NAV",
+      "summary": "Navigation: https:\/\/source1.test\/anime\/bleach-vf\/bleach-001-vf\/"
+    },
+    {
+      "time": "06:16:20.300",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/embed-nwno0nn3drg3.html"
+    },
+    {
+      "time": "06:16:20.611",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/wp-admin\/admin-ajax.php"
+    },
+    {
+      "time": "06:16:21.322",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/static\/most-replayed-v27.js?v=27"
+    },
+    {
+      "time": "06:16:21.362",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-nwno0nn3drg3.html"
+    },
+    {
+      "time": "06:16:21.935",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/static\/img\/buff.svg"
+    },
+    {
+      "time": "06:16:23.189",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-nwno0nn3drg3.html"
+    },
+    {
+      "time": "06:16:25.301",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-nwno0nn3drg3.html"
+    },
+    {
+      "time": "06:16:25.378",
+      "category": "DOM",
+      "summary": "Structure \/anime\/bleach-vf\/bleach-001-vf\/",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/anime\/bleach-vf\/bleach-001-vf\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[{\"selector\":\"select.selectpicker.host-select\",\"count\":7,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR SB\",\"LECTEUR VOE\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":366,\"sample\":[\"366\",\"365\",\"364\",\"363\"]},{\"selector\":\"select.selectpicker.host-select\",\"count\":7,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR SB\",\"LECTEUR VOE\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":366,\"sample\":[\"366\",\"365\",\"364\",\"363\"]}],\"linksCount\":34,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/embed2-voe.test\/embed-nwno0nn3drg3.html\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:16:25.944",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/host3.test\/hls2\/01\/01043\/nwno0nn3drg3_n\/index-v1-a1.m3u8?t=<len:44>&s=1796786182&e=43200&v=&srv=s-box-t-10&i=0.4&sp=0&asn=37054"
+    },
+    {
+      "time": "06:16:26.004",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (480p)",
+      "details": "https:\/\/host3.test\/hls2\/01\/01043\/nwno0nn3drg3_n\/index-v1-a1.m3u8?t=<len:44>&s=1796786182&e=43200&v=&srv=s-box-t-10&i=0.4&sp=0&asn=37054"
+    },
+    {
+      "time": "06:16:26.936",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/embed-nwno0nn3drg3.html"
+    },
+    {
+      "time": "06:16:27.042",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed2-voe.test\/embed-nwno0nn3drg3.html"
+    },
+    {
+      "time": "06:16:28.345",
+      "category": "CLICK",
+      "summary": "Clic select.selectpicker.host-select \"LECTEUR myTV LECTEUR MOON LECTEUR SB LECTEUR VOE LECTEUR Sta\"",
+      "details": "\/anime\/bleach-vf\/bleach-001-vf\/"
+    },
+    {
+      "time": "06:16:29.143",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed2-voe.test\/embed-nwno0nn3drg3.html"
+    },
+    {
+      "time": "06:16:29.288",
+      "category": "SELECT",
+      "summary": "Select select.selectpicker.host-select -> \"LECTEUR MOON\" (7 choix)",
+      "details": "index=1 value=LECTEUR MOON"
+    },
+    {
+      "time": "06:16:29.333",
+      "category": "CLICK",
+      "summary": "Clic select.selectpicker.host-select \"LECTEUR myTV LECTEUR MOON LECTEUR SB LECTEUR VOE LECTEUR Sta\"",
+      "details": "\/anime\/bleach-vf\/bleach-001-vf\/"
+    },
+    {
+      "time": "06:16:29.338",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/e\/inkauczjmshj"
+    },
+    {
+      "time": "06:16:29.834",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/inkauczjmshj\/embed\/details"
+    },
+    {
+      "time": "06:16:29.945",
+      "category": "DOM",
+      "summary": "Structure \/anime\/bleach-vf\/bleach-001-vf\/",
+      "details": "{\"reason\":\"after_select\",\"path\":\"\/anime\/bleach-vf\/bleach-001-vf\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[{\"selector\":\"select.selectpicker.host-select\",\"count\":7,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR SB\",\"LECTEUR VOE\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":366,\"sample\":[\"366\",\"365\",\"364\",\"363\"]},{\"selector\":\"select.selectpicker.host-select\",\"count\":7,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR SB\",\"LECTEUR VOE\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":366,\"sample\":[\"366\",\"365\",\"364\",\"363\"]}],\"linksCount\":34,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/host4.test\/e\/inkauczjmshj\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:16:30.125",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/inkauczjmshj\/embed\/settings"
+    },
+    {
+      "time": "06:16:30.219",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/access\/challenge"
+    },
+    {
+      "time": "06:16:30.562",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/access\/attest"
+    },
+    {
+      "time": "06:16:30.706",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (container)",
+      "details": "https:\/\/host4.test\/e\/inkauczjmshj"
+    },
+    {
+      "time": "06:16:30.885",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/inkauczjmshj\/embed\/playback"
+    },
+    {
+      "time": "06:16:31.754",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host4.test\/e\/inkauczjmshj"
+    },
+    {
+      "time": "06:16:32.456",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/host4.test\/e\/inkauczjmshj"
+    },
+    {
+      "time": "06:16:33.858",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host4.test\/e\/inkauczjmshj"
+    },
+    {
+      "time": "06:16:34.678",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (480p)",
+      "details": "https:\/\/host19.test\/hls2\/09\/09152\/wwy2w8kcpnc9_h\/index-v1-a1.m3u8?t=<len:43>&s=1796786193&e=10800&f=43943820&srv=1070&asn=&sp=4000&p=0"
+    },
+    {
+      "time": "06:16:35.693",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/host19.test\/hls2\/09\/09152\/wwy2w8kcpnc9_h\/index-v1-a1.m3u8?t=<len:43>&s=1796786193&e=10800&f=43943820&srv=1070&asn=&sp=4000&p=0"
+    },
+    {
+      "time": "06:16:35.959",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/host4.test\/e\/inkauczjmshj"
+    },
+    {
+      "time": "06:16:36.122",
+      "category": "CLICK",
+      "summary": "Clic a.btn.next_page \"Next\"",
+      "details": "https:\/\/source1.test\/anime\/bleach-vf\/bleach-002-vf\/"
+    },
+    {
+      "time": "06:16:36.207",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/inkauczjmshj\/embed\/view"
+    },
+    {
+      "time": "06:16:36.425",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/host4.test\/api\/videos\/inkauczjmshj\/embed\/heartbeat"
+    },
+    {
+      "time": "06:16:36.658",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/host4.test\/e\/inkauczjmshj"
+    },
+    {
+      "time": "06:16:36.809",
+      "category": "NAV",
+      "summary": "Navigation: https:\/\/source1.test\/anime\/bleach-vf\/bleach-002-vf\/"
+    },
+    {
+      "time": "06:16:36.975",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    },
+    {
+      "time": "06:16:37.265",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/source1.test\/wp-admin\/admin-ajax.php"
+    },
+    {
+      "time": "06:16:37.740",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    },
+    {
+      "time": "06:16:38.306",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/static\/img\/buff.svg"
+    },
+    {
+      "time": "06:16:39.615",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    },
+    {
+      "time": "06:16:41.715",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    },
+    {
+      "time": "06:16:41.971",
+      "category": "DOM",
+      "summary": "Structure \/anime\/bleach-vf\/bleach-002-vf\/",
+      "details": "{\"reason\":\"page_finished\",\"path\":\"\/anime\/bleach-vf\/bleach-002-vf\/\",\"cf\":false,\"forms\":[{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"},{\"action\":\"\",\"method\":\"GET\",\"input\":\"\"},{\"action\":\"#\",\"method\":\"GET\",\"input\":\"input[name=\\\"phrase\\\"].orig\"}],\"selects\":[{\"selector\":\"select.selectpicker.host-select\",\"count\":7,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR SB\",\"LECTEUR VOE\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":366,\"sample\":[\"366\",\"365\",\"364\",\"363\"]},{\"selector\":\"select.selectpicker.host-select\",\"count\":7,\"sample\":[\"LECTEUR myTV\",\"LECTEUR MOON\",\"LECTEUR SB\",\"LECTEUR VOE\"]},{\"selector\":\"select.c-selectpicker.selectpicker_chapter\",\"count\":366,\"sample\":[\"366\",\"365\",\"364\",\"363\"]}],\"linksCount\":36,\"linksSample\":[{\"text\":\"\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"ACCUEIL\",\"href\":\"https:\/\/source1.test\/\"},{\"text\":\"LISTE\",\"href\":\"https:\/\/source1.test\/liste-danimes\/\"},{\"text\":\"NOUVEAU\",\"href\":\"https:\/\/source1.test\/nouveaux-ajouts\/\"},{\"text\":\"BIENTOT\",\"href\":\"https:\/\/source1.test\/prochainement\/\"}],\"iframes\":[{\"id\":\"\",\"cls\":\"\",\"src\":\"https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html\"}],\"jsVars\":[]}"
+    },
+    {
+      "time": "06:16:42.284",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (480p)",
+      "details": "https:\/\/host3.test\/hls2\/04\/01043\/j3au3cjlkgjx_n\/index-v1-a1.m3u8?t=<len:44>&s=1796786199&e=43200&v=&srv=box-c-o-l-6&i=0.4&sp=0&asn=37054"
+    },
+    {
+      "time": "06:16:42.351",
+      "category": "API",
+      "summary": "Requête sous-ressource",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    },
+    {
+      "time": "06:16:42.364",
+      "category": "SNIFF",
+      "summary": "Flux HLS capturé (Auto)",
+      "details": "https:\/\/host3.test\/hls2\/04\/01043\/j3au3cjlkgjx_n\/index-v1-a1.m3u8?t=<len:44>&s=1796786199&e=43200&v=&srv=box-c-o-l-6&i=0.4&sp=0&asn=37054"
+    },
+    {
+      "time": "06:16:42.416",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (video)",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    },
+    {
+      "time": "06:16:43.816",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    },
+    {
+      "time": "06:16:45.921",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    },
+    {
+      "time": "06:16:48.024",
+      "category": "IFRAME",
+      "summary": "Lecteur play_ready (btn)",
+      "details": "https:\/\/embed2-voe.test\/embed-j3au3cjlkgjx.html"
+    }
+  ]
+}

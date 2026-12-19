@@ -1,0 +1,6 @@
+{
+  "name": "MediaIndex (I-fram-detec)",
+  "description": "Extraction, indexation et surveillance multi-lecteurs vidéo (iframe) pour Films, Séries et Animés, optimisé pour Render 512 Mo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

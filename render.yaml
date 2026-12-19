@@ -1,0 +1,37 @@
+services:
+  - type: web
+    name: mediaindex-ifram-detec
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev --legacy-peer-deps && npm run build
+    startCommand: node --experimental-strip-types server.ts
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: RENDER
+        value: "true"
+      - key: NODE_OPTIONS
+        value: --max-old-space-size=240 --expose-gc
+      - key: RENDER_PLAN
+        value: auto
+      - key: RENDER_MAX_CONCURRENCY
+        value: "4"
+      - key: SKIP_INITIAL_HYDRATION
+        value: "false"
+      - key: SOURCE_BASE_URL
+        sync: false
+      - key: SOURCE_COOKIE
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: ALERT_WEBHOOK_URL
+        sync: false
+      - key: AUTO_PILOT_ENABLED
+        value: "false"
+      - key: AUTO_PILOT_INTERVAL_SECONDS
+        value: "3600"
